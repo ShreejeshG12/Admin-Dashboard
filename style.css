@@ -284,3 +284,13 @@ div>img {
     display: flex;
     align-items: center;
 }
+
+.cards {
+    position: relative;
+}
+
+.card-logo {
+    position: absolute;
+    bottom: 10px;
+    right: 5px;
+}
