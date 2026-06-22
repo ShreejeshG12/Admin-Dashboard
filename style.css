@@ -153,6 +153,7 @@ button {
     grid-column-end: 5;
     gap: 15px;
     background-color: #d3d9d6;
+
 }
 
 .body-content>h1 {
@@ -185,6 +186,8 @@ button {
     height: 200px;
     background-color: #ffff;
     box-shadow: 3px 2px 10px rgba(0, 0, 0, 0.3);
+    gap: 15px;
+    margin-left: 15px;
 }
 
 .right-body-content {
@@ -194,7 +197,7 @@ button {
     grid-row-end: 5;
     grid-column-start: 3;
     grid-column-end: 4;
-    gap: 25px;
+    gap: 15px;
     align-content: stretch;
     padding-right: 50px;
 }
@@ -208,7 +211,6 @@ button {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     padding: 10px;
     gap: 10px;
-    margin-bottom: 50px;
     border-radius: 8px;
     background-color: #f6f6f6;
 
@@ -219,11 +221,10 @@ button {
     flex-direction: column;
     grid-row-start: 2;
     grid-row-end: 3;
-    gap: 25px;
+    gap: 5px;
     border: white 2px solid;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
     padding: 15px;
-    margin-bottom: 50px;
     border-radius: 8px;
     background-color: #f6f6f6;
 }
@@ -272,4 +273,14 @@ div>img {
 .head-icons>img {
     height: 75px;
     width: 75px;
+}
+
+.trending>img {
+    height: 50px;
+    width: 50px;
+}
+
+.trending {
+    display: flex;
+    align-items: center;
 }
