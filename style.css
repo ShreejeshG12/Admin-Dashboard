@@ -248,6 +248,7 @@ li {
     font-size: 25px;
     justify-content: flex-start;
     align-items: center;
+    margin-bottom: 15px;
 }
 
 li>img {
